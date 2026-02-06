@@ -8,6 +8,7 @@ format:
     code-fold: true
     code-tools: true
 ---
+
 Antes de cualquier modelización, es imperativo realizar un análisis exploratorio de datos (EDA) para comprender la estructura subyacente y detectar anomalías. En este reporte analizamos las variables biométricas del conjunto de datos palmerpenguins.
 
 **1. Ingeniería de Datos y Preprocesamiento**
@@ -36,6 +37,7 @@ glimpse(penguins_clean)
 **2.Visualización de la Distribución**
 
 Analizamos la distribución de la longitud del pico mediante curvas de densidad. Este enfoque nos permite comparar la forma de las distribuciones entre especies de manera más suave que un histograma.
+
 ```{r}
 #| label: density-plot
 #| warning: false
@@ -51,8 +53,8 @@ ggplot(penguins_clean, aes(x = bill_length_mm, fill = species)) +
   theme(legend.position = "top")
 ```
 
-**3. Resumen Estadístico Académico **
-Presentamos las medidas de centralización (media) y dispersión (desviación típica) en una tabla formateada profesionalmente con la librería gt.
+**3. Resumen Estadístico Académico** Presentamos las medidas de centralización (media) y dispersión (desviación típica) en una tabla formateada profesionalmente con la librería gt.
+
 ```{r}
 #| label: tabla-resumen
 
@@ -73,5 +75,3 @@ penguins_clean |>
   fmt_number(columns = contains("Media"), decimals = 2) |> 
   fmt_number(columns = contains("SD"), decimals = 2)
 ```
-
-

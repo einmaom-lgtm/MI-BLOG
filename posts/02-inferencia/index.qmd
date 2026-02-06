@@ -39,6 +39,7 @@ Ajustamos el modelo lineal.
 modelo_anova <- aov(body_mass_g ~ species, data = penguins_clean)
 summary(modelo_anova)
 ```
+
 Resultado: Dado que el p-valor es extremadamente bajo, rechazamos la hipótesis nula (H_0). Existen diferencias significativas.
 
 **3. Análisis Post-Hoc (Tukey)**
@@ -53,4 +54,3 @@ tukey <- TukeyHSD(modelo_anova)
 plot(tukey, col = "darkred", las = 1)
 title(main = "Diferencia de Medias (IC 95%)")
 ```
-
