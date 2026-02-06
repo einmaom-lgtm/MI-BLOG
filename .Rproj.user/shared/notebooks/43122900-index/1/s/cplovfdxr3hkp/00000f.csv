@@ -1,0 +1,8 @@
+"0","#| label: vif-plot"
+"0",""
+"0","vif_values <- vif(modelo_lm)"
+"0",""
+"0","barplot(vif_values, "
+"0","        main = ""Diagnóstico VIF (Multicolinealidad)"", "
+"0","        col = ifelse(vif_values > 5, ""red"", ""steelblue""),"
+"0","        ylim = c(0, 5))"

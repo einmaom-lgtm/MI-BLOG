@@ -1,0 +1,5 @@
+"0","#| label: tukey-plot"
+"0",""
+"0","tukey <- TukeyHSD(modelo_anova)"
+"0",""
+"0","plot(tukey, col = ""darkred"", las = 1)"
